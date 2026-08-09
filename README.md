@@ -1,3 +1,5 @@
+<a id="readme-top"></a>
+
 # 무디트리 (MoodiTree)
 
 ![React](https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=black)
@@ -7,6 +9,8 @@
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 
 사용자가 입력한 문장을 분석해 감정을 진단하고, 감정에 맞는 음악과 영화를 추천하는 웹 서비스입니다. K-Digital Training 팀 프로젝트로 시작했습니다(2025.06 ~ 2025.07, 프론트엔드 2명·백엔드 2명).
+
+[**라이브 데모 »**](https://mooditree.vercel.app)
 
 ## 목차
 
@@ -19,6 +23,9 @@
 7. [라우트](#라우트)
 8. [API](#api)
 9. [팀](#팀)
+10. [로드맵](#로드맵)
+11. [라이선스](#라이선스)
+12. [연락처](#연락처)
 
 ## 주요 기능
 
@@ -143,3 +150,19 @@ mooditree-server/
 ## 팀
 
 프론트엔드 2명·백엔드 2명, 총 4명이 참여했습니다. 기여 내역은 각자 GitHub 커밋 히스토리를 참고해주세요.
+
+## 로드맵
+
+- [x] 감정 진단과 콘텐츠 추천 흐름 구현
+- [x] 감정 기록·캘린더 구현
+- [x] 프론트엔드 공개 배포
+
+## 라이선스
+
+별도 오픈소스 라이선스는 지정되어 있지 않습니다. 팀 프로젝트 결과물의 이용 범위는 저장소 소유 팀의 정책을 따릅니다.
+
+## 연락처
+
+문의와 버그 제보는 이 저장소의 GitHub Issues를 이용해주세요.
+
+<p align="right">(<a href="#readme-top">맨 위로</a>)</p>
